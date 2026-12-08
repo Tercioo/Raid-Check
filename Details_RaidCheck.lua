@@ -88,16 +88,8 @@ local getUnitId = function(i)
 	return unitId
 end
 
-local gameVersion, buildNumber, releaseData, tocNumber = GetBuildInfo()
-
 local getCleuName = function(unitId)
-	if (tocNumber >= 100200) then
-		local cleuName = Details:GetFullName(unitId)
-		return cleuName
-	else
-		local cleuName = GetCLName(unitId)
-		return cleuName
-	end
+	return Details:GetFullName(unitId)
 end
 
 --create the plugin object
